@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title id="title">Multi-Source Audio Player</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" href="favicon_inactive.png" id="icon">
+        <script src="playlist.js"></script>
+        <script src="main.js" defer></script>
+    </head>
+    <body>
+        <h1 id="playlist-title">Pick a playlist!</h1>
+        <div id="playlist-select">
+            
+        </div>
+        <div id="player-menu" hidden>
+            <div id="media-menu" style="left:auto;right:auto;">
+                <h2>Now playing: <strong><span id="now-playing"></span></strong></h2>
+                <div id="spotify-wrapper" hidden>
+                    <!--<iframe data-testid="embed-iframe" style="border-radius:12px" src=""width="100%" height="50%" frameBorder="0" allowfullscreen="" allow="autoplay;clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" id="spotify-iframe"></iframe>-->
+                </div>
+                <div id="local-wrapper" style="display:flex; justify-content:center;">
+                    <button onclick = "prevSong(); this.blur();"><< (Q)</button>
+                    <audio id="local-audio" controls="true">
+                        <source src="" type="audio/mpeg" id="local-audio-source">
+                    </audio>
+                    <button onclick = "nextSong(); this.blur();">>> (E)</button>
+                </div>
+            </div>
+            <!--<span id="progress-display" style="width:50%;height:20px;display:flex">
+                <div id="progress-bar" style="width:50%;height:100%; background-color:aliceblue;"></div>
+                <div id="progress-filler" style="width:50%;height:100%; background-color: black;"></div>
+            </span>-->
+            <div id="controls" style="display:flex;justify-content:center;">
+                <button onclick = "loop(); this.blur();" class="text-button" id="loop-button">Loop (L): OFF</button>
+                <button onclick="toggle(); this.blur();" id="play-button">|></button>
+                <button onclick = "scramble(); this.blur();" class="text-button">Scramble (S)</button>
+            </div>
+            <div style="display:flex;justify-content:center">
+                <button onclick="toggleElem('hide'); this.blur();" class="text-button">Hide Interface</button>
+                <button onclick="toggleElem('queue'); this.blur();" class="text-button">Show Queue</button>
+            </div>
+            <!--<div style="display:flex;justify-content:center;background-color:black;position:absolute;top:25%;">
+                <div id="queue_div" hidden>
+                    <button onclick="toggleElem('queue_div'); this.blur();">↵</button>
+                    
+                </div>
+            </div>-->
+        </div>
+        <ol id="queue" hidden></ol>
+        <div id="hide" style="width:100%;height:100%;position:absolute;top:0;left:0;background-color:black" hidden></div>
+        
+    </body>
+    
+</html>
