@@ -1,7 +1,9 @@
 :root{
     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #111111;
-    color:#EEEEEE;
+    --bg: #111111;
+    --secondary: #EEEEEE;
+    background-color: var(--bg);
+    color:var(--secondary);
 }
 h1,h2,h3{
    text-align: center;
@@ -16,7 +18,7 @@ h1,h2,h3{
     background-color:#BBBBBB;
 }
 button{
-    background-color:#EEEEEE;
+    background-color: var(--secondary);
     width:50px;
     height:50px;
     border-radius: 100%;
