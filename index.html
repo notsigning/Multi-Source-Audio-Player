@@ -38,16 +38,14 @@
             </div>
             <div style="display:flex;justify-content:center">
                 <button onclick="toggleElem('hide'); this.blur();" class="text-button">Hide Interface</button>
-                <button onclick="toggleElem('queue'); this.blur();" class="text-button">Show Queue</button>
+                <button onclick="toggleElem('queue_wrapper'); this.blur();" class="text-button">Show Queue</button>
             </div>
-            <!--<div style="display:flex;justify-content:center;background-color:black;position:absolute;top:25%;">
-                <div id="queue_div" hidden>
-                    <button onclick="toggleElem('queue_div'); this.blur();">↵</button>
-                    
-                </div>
-            </div>-->
         </div>
-        <ol id="queue" hidden></ol>
+        <div id="queue_wrapper" style="position:absolute;top:50px;background-color:black; height:400px; padding:20px; overflow:auto;" hidden>
+            <button onclick="toggleElem('queue_wrapper'); this.blur();" class="text-button" style="height:25px;">X</button>
+            <ol id="queue"></ol>
+        </div>
+        
         <div id="hide" style="width:100%;height:100%;position:absolute;top:0;left:0;background-color:black" hidden></div>
         
     </body>

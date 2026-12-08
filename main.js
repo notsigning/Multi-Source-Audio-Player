@@ -61,6 +61,7 @@ function loadQueue() {
   queue.forEach((i) => {
     const li = document.createElement("li");
     li.innerText = i.slice(i.lastIndexOf("/") + 1);
+    // if (li.innerText == now_playing.innerText) li.style = "color:aquamarine";
     queueElem.appendChild(li);
   })
 }
