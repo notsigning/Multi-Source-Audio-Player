@@ -11,10 +11,7 @@ Playlists = [
       "./Sample Songs/Lol.m4a",
       "./Sample Songs/The_Archives.m4a",
       "./Sample Songs/Why.m4a",
-      "./Sample Songs/Ambient loop.m4a",
-      "./Sample Songs/Clown.m4a",
-      "./Sample Songs/Propaganda 2.m4a",
-      "./Sample Songs/Super happy birthday.m4a",
+      "./Sample Songs/nuclear drums (1).m4a",
     ]
   },
   {

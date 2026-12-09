@@ -41,8 +41,8 @@
                 <button onclick="toggleElem('queue_wrapper'); this.blur();" class="text-button">Show Queue</button>
             </div>
         </div>
-        <div id="queue_wrapper" style="position:absolute;top:50px;background-color:black; height:400px; padding:20px; overflow:auto;" hidden>
-            <button onclick="toggleElem('queue_wrapper'); this.blur();" class="text-button" style="height:25px;">X</button>
+        <div id="queue_wrapper" class="queue_wrapper" hidden>
+            <button onclick="toggleElem('queue_wrapper'); this.blur();" class="text-button" style="height:25px;position:fixed;">X</button>
             <ol id="queue"></ol>
         </div>
         

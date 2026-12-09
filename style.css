@@ -17,6 +17,15 @@ h1,h2,h3{
 .button-selected{
     background-color:#BBBBBB;
 }
+.queue_wrapper{
+    position:absolute;
+    top:50px;
+    background-color:var(--bg);
+    border-style:double;
+    height:400px;
+    padding:30px;
+    overflow:auto;
+}
 button{
     background-color: var(--secondary);
     width:50px;

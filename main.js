@@ -10,7 +10,7 @@ let index = 0;
 let queue = [];
 let usedindices = [];
 // Load a song given a url or a file location
-// TODO: make it play by itself
+// TODO: add spotify support? I'm too busy lately though
 function loadSong(location) {
   if (location.slice(0, 30) != "https://open.spotify.com/embed") {
     // console.log("This is a local file!");
@@ -206,7 +206,6 @@ for (let i = 0; i < Playlists.length; i++){
 }
 /*
 Features to add:
-Scroll
 Actual picture icons for buttons
 fancy reactivity?
 */
